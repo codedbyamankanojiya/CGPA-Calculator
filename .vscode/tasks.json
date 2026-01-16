@@ -1,0 +1,30 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build CGPA Calculator",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-o",
+                "${workspaceFolder}/bin/CGPACalculator.exe",
+                "${workspaceFolder}/src/main.cpp",
+                "${workspaceFolder}/src/AcademicProfile.cpp",
+                "${workspaceFolder}/src/Course.cpp",
+                "${workspaceFolder}/src/Semester.cpp",
+                "${workspaceFolder}/src/StorageManager.cpp",
+                "-I${workspaceFolder}/include",
+                "-std=c++17"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"],
+            "presentation": {
+                "reveal": "silent",
+                "panel": "shared"
+            }
+        }
+    ]
+}
